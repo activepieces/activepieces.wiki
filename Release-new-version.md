@@ -1,0 +1,4 @@
+- Update `src/frontend/package.json` with the new frontend version
+- Update `src/backend/backend-loader/pom.xml` with the new backend version
+- Merge into `dev` branch
+- Enjoy!
